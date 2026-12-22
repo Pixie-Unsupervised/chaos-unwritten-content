@@ -38,6 +38,20 @@ Meet a mischievous technowitch, a witty architect, an opinionated electronic uni
 
 ---
 
+### Beneath the Ordinary — v1.0
+
+*An extraordinary world hiding in plain sight.*
+
+Discover a hidden supernatural society nestled within the familiar landscapes of the Pacific Northwest, where ancient magic, modern technology and everyday life quietly coexist.
+
+Meet a charismatic high elf, a curious aspiring novelist, an adventurous dog and a team of supernatural researchers exploring the extraordinary.
+
+**Genre:** Contemporary Fantasy · Supernatural · Exploration · Adventure
+
+[Explore & Download Beneath the Ordinary](../../releases/tag/beneath-the-ordinary-v1.0)
+
+---
+
 ## Getting Started
 
 1. Choose a collection that catches your imagination.
